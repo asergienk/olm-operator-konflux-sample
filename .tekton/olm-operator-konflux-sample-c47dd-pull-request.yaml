@@ -339,7 +339,7 @@ spec:
       taskRef:
         params:
         - name: url
-          value: https://github.com/asergienk/konflux-ci_konflux-operator-tasks.git
+          value: https://github.com/asergienk/konflux-operator-tasks
         - name: revision
           value: feat/CLOUDDST-33370-fips-report-bundle-scope-tasks
         - name: pathInRepo
