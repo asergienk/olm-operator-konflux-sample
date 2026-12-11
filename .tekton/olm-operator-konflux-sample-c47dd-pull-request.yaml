@@ -339,9 +339,9 @@ spec:
       taskRef:
         params:
         - name: url
-          value: https://github.com/redhat-chai-bot/konflux-ci_konflux-operator-tasks.git
+          value: https://github.com/asergienk/konflux-ci_konflux-operator-tasks.git
         - name: revision
-          value: task-security-context-hardening
+          value: feat/CLOUDDST-33370-fips-report-bundle-scope-tasks
         - name: pathInRepo
           value: task/fips-operator-bundle-check-oci-ta/0.1/fips-operator-bundle-check-oci-ta.yaml
         resolver: git
